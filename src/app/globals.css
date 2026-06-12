@@ -1,0 +1,74 @@
+/* ── 디자인 토큰 (HTML 앱과 동일) ── */
+:root {
+  --sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  --serif: 'Noto Serif KR', Georgia, serif;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --bg:      #FBF8F2;
+  --bg2:     #F3EEE4;
+  --ink:     #1A1714;
+  --ink2:    #5C554D;
+  --ink3:    #9A9089;
+  --line:    #E5DECF;
+  --gold:    #9A7B4F;
+  --gold-bg: #F0E8D8;
+
+  --reader-fs:   17px;
+  --reader-font: 'Noto Serif KR', Georgia, serif;
+  --reader-lh:   1.85;
+}
+
+.theme-sepia {
+  --bg:      #F4ECD8;
+  --bg2:     #EADFC4;
+  --ink:     #3A2F1E;
+  --ink2:    #6B5C42;
+  --ink3:    #9C8A6A;
+  --line:    #DDCDA8;
+  --gold:    #8A6A3A;
+  --gold-bg: #E5D7B5;
+}
+
+.theme-night {
+  --bg:      #161514;
+  --bg2:     #211F1C;
+  --ink:     #D8D2C8;
+  --ink2:    #A39C90;
+  --ink3:    #6E675C;
+  --line:    #322F2A;
+  --gold:    #C9A86A;
+  --gold-bg: #2A2620;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar { display: none; }
+* { scrollbar-width: none; }
+
+/* 버튼 리플 */
+@keyframes ripple { to { transform: scale(5); opacity: 0; } }
+.ripple-ink {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  transform: scale(0);
+  animation: ripple 0.55s ease-out;
+  pointer-events: none;
+}
+
+/* 공통 애니메이션 */
+@keyframes slideUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes shimmer { 0% { background-position: 100% 0; } 100% { background-position: -100% 0; } }

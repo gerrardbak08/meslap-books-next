@@ -1,0 +1,293 @@
+{
+  "_comment": "MESLAP 발간 카탈로그. category = 2-pipeline content 폴더키와 일치. 가격: 0=무료, 1500=라이트(~20편), 2500=정규(21편+). pass=전권 패스.",
+  "_audioComment": "오디오 파일 경로 규칙: meslap-app/www/audio/{slug}/{log_no}.mp3 — 리더에서 audio/{slug}/{log_no}.mp3 로 참조. 2-pipeline/generate_audio.py 로 생성.",
+  "author": "박상혁 목사",
+  "church": "사랑과 평안의 교회",
+  "publisher": {
+    "name": "MeslapBooks",
+    "korName": "메스랩북스",
+    "tagline": "말씀이 삶이 되는 자리",
+    "background": [
+      "MeslapBooks는 박상혁 목사가 네이버 블로그에 나눠 온 말씀 묵상을 주제별로 엮어 펴내는 모바일 전자책입니다.",
+      "흩어져 있던 글들을 한 권의 흐름으로 모아, 손 안에서 차분히 읽을 수 있도록 다듬었습니다."
+    ],
+    "purpose": [
+      "바쁜 일상 속에서도 말씀 앞에 머무는 시간을 돕기 위해 시작했습니다.",
+      "언제 어디서나 묵상하고, 다시 하나님께 걸어가는 길을 함께 걷기를 바랍니다."
+    ]
+  },
+  "about": {
+    "author": {
+      "name": "박상혁 목사",
+      "lines": [
+        "거대한 전략보다 성경을 읽고 기도하며, 성령의 인도하심을 따라 한 걸음씩 반응해 온 목회자입니다.",
+        "오순절의 역동성과 개혁주의 신학을 함께 붙들며, \"성령 51, 말씀 49\"라는 표현으로 그 균형을 설명합니다.",
+        "약 7년간 조직신학을 교회의 언어로 풀어 설교하며, 성도들이 흔들리지 않는 신앙의 골격을 세우도록 힘써 왔습니다."
+      ]
+    },
+    "church": {
+      "name": "사랑과 평안의 교회",
+      "lines": [
+        "거대한 시스템이 아니라, 말씀과 기도로 삶 자체를 예수께 배우는 공동체로 25년간 형성되어 왔습니다.",
+        "중심축은 '경외와 순종' — 하나님을 경외함으로 기꺼이 즐거운 마음으로 순종하는 삶입니다.",
+        "경외 → 성령의 인도 → 말씀과 기도 → 즐거운 순종 → 삶의 변화 → 공동체 형성으로 이어지는 영적 생태계를 지향합니다."
+      ]
+    }
+  },
+  "pass": {
+    "price": 0,
+    "title": "전권 패스",
+    "desc": "모든 책을 영구 소장 · 신간 자동 포함"
+  },
+  "legal": {
+    "_comment": "법무 초안(legal/*.md)의 간결한 요약. 전문이 아닌 요지이며, 전문은 정식 출시 시 앱 내 제공.",
+    "intro": "아래는 주요 정책의 요지입니다. 각 정책의 전문은 정식 출시 시 앱 내에 제공됩니다.",
+    "bibleNotice": "인용 성경 본문의 저작권은 각 번역본 저작권자에게 있습니다. 개역개정 © 대한성서공회 등.",
+    "footnote": "본 내용은 베타용 요약 초안이며, 정식 시행 전 변경될 수 있습니다.",
+    "sections": [
+      {
+        "id": "privacy",
+        "title": "개인정보처리방침",
+        "body": [
+          "회원가입 시 이메일·이름·비밀번호를 수집하고, 이용 과정에서 접속 기록·기기 정보·읽기 진행률이 자동 생성됩니다.",
+          "수집한 정보는 회원 식별과 인증, 콘텐츠 열람 권한 관리, 읽기 환경 제공, 문의 응대와 서비스 개선에 사용합니다.",
+          "회원 탈퇴 시 정보는 지체 없이 파기하며, 법령상 보존이 필요한 기록은 해당 기간 동안 보관합니다.",
+          "인증·데이터 저장은 Supabase가 처리하며, 유료 결제 도입 시 결제는 Toss Payments가 처리합니다(결제수단 정보는 결제대행사가 보관).",
+          "이용자는 본인 정보의 열람·정정·삭제·처리정지를 언제든 요청할 수 있습니다."
+        ]
+      },
+      {
+        "id": "terms",
+        "title": "이용약관",
+        "body": [
+          "콘텐츠는 박상혁 목사의 말씀 묵상을 주제별로 엮은 전자책이며, 저작권은 박상혁 목사와 MeslapBooks에 귀속됩니다.",
+          "회원은 개인적·비상업적 열람 목적으로만 이용할 수 있으며, 무단 복제·배포·전송·캡처 공유는 금지됩니다.",
+          "무료책은 무상 제공되며, 유료책은 단건 구매로 영구 열람 권한을 얻습니다(유료 도입 시).",
+          "콘텐츠에 인용된 성경 등 제3자 저작물의 권리는 각 권리자에게 있습니다.",
+          "본 약관은 대한민국 법령에 따르며, 변경 시 적용일자와 사유를 앱 내에 공지합니다."
+        ]
+      },
+      {
+        "id": "refund",
+        "title": "환불 규정 (유료 시 적용)",
+        "body": [
+          "베타(무료) 기간에는 결제가 없어 적용되지 않으며, 유료 결제 도입 시 시행됩니다.",
+          "콘텐츠 열람을 시작하지 않았다면 결제일로부터 7일 이내 청약철회 및 전액 환불이 가능합니다.",
+          "열람을 시작한 디지털콘텐츠는 전자상거래법에 따라 청약철회가 제한될 수 있습니다.",
+          "다만 콘텐츠에 하자(열람 불가, 표시와 다른 내용 등)가 있으면 열람 여부와 관계없이 환불·교환이 가능합니다."
+        ]
+      },
+      {
+        "id": "bible",
+        "title": "성경·인용 저작권 고지",
+        "body": [
+          "콘텐츠에는 성경 본문 인용이 포함되며, 성경 번역본의 저작권은 각 번역본 저작권자에게 있습니다.",
+          "개역개정판 © 대한성서공회. NIV © Biblica, Inc. 무단 전재·복제를 금합니다.",
+          "인용 시 장·절과 번역본명을 표기하며, 상업적 배포 시 저작권자의 허락 조건을 준수합니다."
+        ]
+      },
+      {
+        "id": "beta",
+        "title": "베타 안내",
+        "body": [
+          "현재 서비스는 베타(시험 제공) 단계입니다.",
+          "콘텐츠·기능·데이터는 사전 통지 없이 변경·중단될 수 있으며, 베타 기간 중 데이터 보존은 보장되지 않습니다.",
+          "회원 정보는 현재 기기에 임시 저장되며, 추후 정식 계정 체계로 대체될 예정입니다."
+        ]
+      }
+    ]
+  },
+  "books": [
+    {
+      "slug": "spirit-guide",
+      "category": "01_성령인도_지침",
+      "sort_order": 1,
+      "series": "복된 삶 시리즈 · 제1권",
+      "title": "성령의 인도하심을<br>따라가는 복된 삶의 지침",
+      "subtitle": "로마서 8장, 성령을 따라 사는 열 걸음",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#1A5C3A",
+      "coverTo": "#2D8A55",
+      "coverMotif": "dove",
+      "volume": "제1권",
+      "published": true
+    },
+    {
+      "slug": "spirit-secret",
+      "category": "02_비결",
+      "sort_order": 2,
+      "series": "복된 삶 시리즈 · 제2권",
+      "title": "성령의 인도하심을<br>따라가는 복된 삶의 비결",
+      "subtitle": "분별·말씀·기도로 길을 밝히는 여덟 비결",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#2A6F4A",
+      "coverTo": "#3C9A66",
+      "coverMotif": "lamp",
+      "volume": "제2권",
+      "published": true
+    },
+    {
+      "slug": "blessed-church",
+      "category": "04_예수이름의권세_복된교회",
+      "sort_order": 3,
+      "series": "복된 교회 시리즈",
+      "title": "예수 이름의 권세가<br>흐르는 복된 교회",
+      "subtitle": "돌아섬과 회개, 그리고 믿음의 갱신",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#7A4A2A",
+      "coverTo": "#A8703C",
+      "coverMotif": "flame",
+      "published": true
+    },
+    {
+      "slug": "blessed-family",
+      "category": "05_복된가정",
+      "sort_order": 4,
+      "series": "복된 가정 시리즈",
+      "title": "하나님이 기뻐하시는<br>복된 가정",
+      "subtitle": "말씀 위에 세우는 가정의 길",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#8A5A2A",
+      "coverTo": "#B8843C",
+      "coverMotif": "home",
+      "published": true
+    },
+    {
+      "slug": "prayer",
+      "category": "15_기도",
+      "sort_order": 5,
+      "series": "복된 삶 시리즈",
+      "title": "기도,<br>주님과의 소통",
+      "subtitle": "응답을 넘어 동행으로",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#3A4A6A",
+      "coverTo": "#5A6E9A",
+      "coverMotif": "hands",
+      "published": true
+    },
+    {
+      "slug": "bible-guide",
+      "category": "14_성경론_길잡이",
+      "sort_order": 10,
+      "series": "조직신학 길잡이",
+      "title": "말씀 앞에 서다",
+      "subtitle": "성경을 어떻게 읽을 것인가",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#4A3A6A",
+      "coverTo": "#6E5A9A",
+      "coverMotif": "book",
+      "published": true
+    },
+    {
+      "slug": "doctrine-god",
+      "category": "07_신론",
+      "sort_order": 11,
+      "series": "조직신학 · 제1권",
+      "title": "하나님은<br>어떤 분이신가",
+      "subtitle": "신론 — 삼위일체와 하나님의 속성",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#3A3A5C",
+      "coverTo": "#55558A",
+      "coverMotif": "trinity",
+      "volume": "제1권",
+      "published": true
+    },
+    {
+      "slug": "doctrine-man",
+      "category": "08_인간론_죄론",
+      "sort_order": 12,
+      "series": "조직신학 · 제2권",
+      "title": "존귀한 인간,<br>그리고 죄",
+      "subtitle": "인간론과 죄론",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#5C3A4A",
+      "coverTo": "#8A556E",
+      "coverMotif": "dust",
+      "volume": "제2권",
+      "published": true
+    },
+    {
+      "slug": "doctrine-christ",
+      "category": "09_기독론",
+      "sort_order": 13,
+      "series": "조직신학 · 제3권",
+      "title": "예수 그리스도를<br>아는 지식",
+      "subtitle": "기독론 — 그리스도의 인격과 사역",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#6A2A2A",
+      "coverTo": "#9A3C3C",
+      "coverMotif": "cross",
+      "volume": "제3권",
+      "published": true
+    },
+    {
+      "slug": "doctrine-salvation",
+      "category": "10_구원론",
+      "sort_order": 14,
+      "series": "조직신학 · 제4권",
+      "title": "은혜로 받은 구원",
+      "subtitle": "구원론 — 칭의·성화·견인의 확신",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#2A5C6A",
+      "coverTo": "#3C8A9A",
+      "coverMotif": "anchor",
+      "volume": "제4권",
+      "published": true
+    },
+    {
+      "slug": "doctrine-spirit",
+      "category": "06_성령론",
+      "sort_order": 15,
+      "series": "조직신학 · 제5권",
+      "title": "성령을 따라<br>사는 삶",
+      "subtitle": "성령론 — 성령의 인격과 사역",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#2A6A5C",
+      "coverTo": "#3C9A86",
+      "coverMotif": "fire",
+      "volume": "제5권",
+      "published": true
+    },
+    {
+      "slug": "doctrine-church",
+      "category": "12_교회론_예배",
+      "sort_order": 16,
+      "series": "조직신학 · 제6권",
+      "title": "교회를<br>아는 지식",
+      "subtitle": "교회론 — 교회의 본질과 예배",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#4A5A2A",
+      "coverTo": "#6E8A3C",
+      "coverMotif": "pillar",
+      "volume": "제6권",
+      "published": true
+    },
+    {
+      "slug": "doctrine-last",
+      "category": "11_종말론",
+      "sort_order": 17,
+      "series": "조직신학 · 제7권",
+      "title": "마지막 때와<br>영원한 소망",
+      "subtitle": "종말론 — 재림·부활·심판",
+      "price": 0,
+      "free": true,
+      "coverFrom": "#3A2A5C",
+      "coverTo": "#5A3C8A",
+      "coverMotif": "star",
+      "volume": "제7권",
+      "published": true
+    }
+  ]
+}
